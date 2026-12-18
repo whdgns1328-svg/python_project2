@@ -7,6 +7,7 @@ import project2_final_real as pj2
 
 
 # OS별 한글 폰트 자동 설정
+import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
 import os 
 import platform
